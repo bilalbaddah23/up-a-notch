@@ -2,6 +2,6 @@
   "name": "Up A Notch",
   "slug": "up-a-notch",
   "iisName": "ArtisanUpANotch",
-  "domain": "up-a-notch.example.com",
+  "domain": "up-a-notch.duckdns.org",
   "previewPort": 6055
 }

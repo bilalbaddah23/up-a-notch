@@ -1,29 +1,71 @@
 {
   "brand": "Up A Notch",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/up_a_notch.lb/",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=up-a-notch",
+  "category": "Hot sauce",
+  "tagline": "Pass the heat",
+  "intro": "Compare the Lebanese, verde and red sauces. Pick a bottle for sandwiches, grilled vegetables or a long lunch.",
+  "about": "Up A Notch makes Lebanese hot sauces: Lebanese, verde and red. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/lebanese-twist-bottle-up-a-notch.jpeg",
+  "story": "/images/verde-hot-sauce-bottle-up-a-notch.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Hot Sauce Lebanese (Bottle) \u2013 Up A Notch",
-      "url": "https://madebynaturelb.com/shop/lebanese-twist-bottle-up-a-notch/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Lebanese-Bottle-Up-A-Notch.jpeg",
-      "price": "8.00",
-      "file": "lebanese-twist-bottle-up-a-notch.jpeg"
+      "id": "hot-sauce-lebanese-bottle",
+      "name": "Hot Sauce Lebanese (Bottle)",
+      "collection": "Hot sauces",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hot Sauce Lebanese (Bottle), from Up A Notch. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/lebanese-twist-bottle-up-a-notch.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/lebanese-twist-bottle-up-a-notch/"
     },
     {
-      "title": "Hot Sauce Verde (Bottle) \u2013 Up A Notch",
-      "url": "https://madebynaturelb.com/shop/verde-hot-sauce-bottle-up-a-notch/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Verde-Bottle-Up-A-Notch.jpeg",
-      "price": "6.50",
-      "file": "verde-hot-sauce-bottle-up-a-notch.jpeg"
+      "id": "hot-sauce-verde-bottle",
+      "name": "Hot Sauce Verde (Bottle)",
+      "collection": "Hot sauces",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hot Sauce Verde (Bottle), from Up A Notch. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/verde-hot-sauce-bottle-up-a-notch.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/verde-hot-sauce-bottle-up-a-notch/"
     },
     {
-      "title": "Hot Sauce Red (Bottle) \u2013 Up A Notch",
-      "url": "https://madebynaturelb.com/shop/classic-red-hot-sauce-bottle-up-a-notch/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Red-Bottle-Up-A-Notch.jpeg",
-      "price": "6.50",
-      "file": "classic-red-hot-sauce-bottle-up-a-notch.jpeg"
+      "id": "hot-sauce-red-bottle",
+      "name": "Hot Sauce Red (Bottle)",
+      "collection": "Hot sauces",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hot Sauce Red (Bottle), from Up A Notch. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/classic-red-hot-sauce-bottle-up-a-notch.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/classic-red-hot-sauce-bottle-up-a-notch/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=up-a-notch"
+  "services": [],
+  "branches": []
 }
