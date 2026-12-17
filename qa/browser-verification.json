@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "browser": "Edge",
+  "widths": [
+    1366,
+    768,
+    360
+  ],
+  "prices": [
+    6.5,
+    6.5,
+    8
+  ],
+  "checks": [
+    "carousel",
+    "width",
+    "photo decoding",
+    "search reset",
+    "price sort",
+    "enlarge photo",
+    "save and reload",
+    "two item subtotal",
+    "remove favourite"
+  ]
+}

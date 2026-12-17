@@ -1,0 +1,29 @@
+{
+  "brand": "Up A Notch",
+  "products": [
+    {
+      "title": "Hot Sauce Lebanese (Bottle) \u2013 Up A Notch",
+      "url": "https://madebynaturelb.com/shop/lebanese-twist-bottle-up-a-notch/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Lebanese-Bottle-Up-A-Notch.jpeg",
+      "price": "8.00",
+      "file": "lebanese-twist-bottle-up-a-notch.jpeg"
+    },
+    {
+      "title": "Hot Sauce Verde (Bottle) \u2013 Up A Notch",
+      "url": "https://madebynaturelb.com/shop/verde-hot-sauce-bottle-up-a-notch/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Verde-Bottle-Up-A-Notch.jpeg",
+      "price": "6.50",
+      "file": "verde-hot-sauce-bottle-up-a-notch.jpeg"
+    },
+    {
+      "title": "Hot Sauce Red (Bottle) \u2013 Up A Notch",
+      "url": "https://madebynaturelb.com/shop/classic-red-hot-sauce-bottle-up-a-notch/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/04/Hot-Sauce-Red-Bottle-Up-A-Notch.jpeg",
+      "price": "6.50",
+      "file": "classic-red-hot-sauce-bottle-up-a-notch.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=up-a-notch"
+}
